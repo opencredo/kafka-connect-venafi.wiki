@@ -2,7 +2,7 @@
   Url to TPP api with /VEDSDK
 
   * Type: string
-  * Valid Values: org.apache.kafka.common.config.ConfigDef$NonEmptyStringWithoutControlChars@1f59a598
+  * Valid Values: Non Empty String Without Control Chars 
   * Importance: high
 
 ``venafi.password``
@@ -22,7 +22,7 @@
 
   * Type: string
   * Default: TPP-LOGS
-  * Valid Values: org.apache.kafka.common.config.ConfigDef$NonEmptyStringWithoutControlChars@1e178745
+  * Valid Values: Non Empty String Without Control Chars 
   * Importance: high
 
 ``venafi.batch.size``
