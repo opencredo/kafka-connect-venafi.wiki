@@ -2,14 +2,19 @@
   Url to TPP api with /VEDSDK
 
   * Type: string
-  * Default: https://localhost:443/vedsdk
+  * Valid Values: org.apache.kafka.common.config.ConfigDef$NonEmptyStringWithoutControlChars@1f59a598
   * Importance: high
 
 ``venafi.password``
   The password to use with the /VEDSDK api.
 
   * Type: string
-  * Default: placeholder_password
+  * Importance: high
+
+``venafi.username``
+  The username to use with the /VEDSDK api.
+
+  * Type: string
   * Importance: high
 
 ``venafi.topic``
@@ -17,13 +22,7 @@
 
   * Type: string
   * Default: TPP-LOGS
-  * Importance: high
-
-``venafi.username``
-  The username to use with the /VEDSDK api.
-
-  * Type: string
-  * Default: placeholder_username
+  * Valid Values: org.apache.kafka.common.config.ConfigDef$NonEmptyStringWithoutControlChars@1e178745
   * Importance: high
 
 ``venafi.batch.size``
@@ -31,6 +30,7 @@
 
   * Type: int
   * Default: 100
+  * Valid Values: [2,...,10000]
   * Importance: low
 
 ``venafi.poll.interval``
@@ -39,3 +39,4 @@
   * Type: int
   * Default: 1000
   * Importance: low
+
