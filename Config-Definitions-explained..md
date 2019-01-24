@@ -2,7 +2,7 @@
   Url to TPP api with /VEDSDK
 
   * Type: string
-  * Valid Values: Non Empty String Without Control Chars 
+  * Valid Values: non-empty string and no ISO control characters
   * Importance: high
 
 ``venafi.password``
@@ -22,7 +22,7 @@
 
   * Type: string
   * Default: TPP-LOGS
-  * Valid Values: Non Empty String Without Control Chars 
+  * Valid Values: non-empty string and no ISO control characters
   * Importance: high
 
 ``venafi.batch.size``
